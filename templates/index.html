@@ -1,0 +1,17 @@
+<!DOCTYPE <html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+    <title>Site Proto</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"
+</head>
+<body>
+    <h1>Başlık,{{isim}}</h1> 
+    <p>Paragraf testi</p>
+
+    <form action="/selamla" method="POST">
+      <input type="text" name="kullanici_adi" placeholder="Adını yaz">
+      <button type="submit">Gönder</button>
+    </form>
+</body>
+</html>
